@@ -1,0 +1,316 @@
+(footprint "USB_A_Wuerth_614004134726_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "USB A connector https://www.we-online.com/catalog/datasheet/614004134726.pdf")
+	(tags "USB_A Female Connector receptacle")
+	(property "Reference" "REF**"
+		(at 0 -5.08 0)
+		(layer "F.SilkS")
+		(uuid "fb68b019-337a-49a1-a662-23a9bce7af7c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "USB_A_Wuerth_614004134726_Horizontal"
+		(at 0 5.08 0)
+		(layer "F.Fab")
+		(uuid "6f4183af-2dd5-4655-854c-92e475de5dd5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe4495b6-1bf6-47f9-a7bb-00b263fdc3d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78be97a5-d5f0-4ebd-8a71-2c8f53da0483")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -12.43 -3.65)
+		(end -12.43 3.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "072dc82b-23e7-4639-8308-9e393f51e98a")
+	)
+	(fp_line
+		(start -12.43 -3.65)
+		(end -1.98 -3.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8e69aef5-c164-4e0b-84e1-eea4c3819fd3")
+	)
+	(fp_line
+		(start -12.43 3.65)
+		(end -1.98 3.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f8dcd32a-12e2-4b5d-a865-43bdf6c02e97")
+	)
+	(fp_line
+		(start -0.5 4.03)
+		(end 0.5 4.03)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7a85e2bc-93d7-4f9f-b24c-8c69670f0169")
+	)
+	(fp_line
+		(start 0.52 -3.65)
+		(end 5.02 -3.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c7372c88-174f-4264-a1bd-49eba9edd7b7")
+	)
+	(fp_line
+		(start 0.52 3.65)
+		(end 5.02 3.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "93572e32-7076-4927-96e0-5389c171fa03")
+	)
+	(fp_line
+		(start 7.07 -1.5)
+		(end 7.07 1.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a8121a5-30d0-47d1-a7b7-1011f40b2234")
+	)
+	(fp_line
+		(start -12.83 -4.3)
+		(end 7.85 -4.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0f37747c-8f06-4ee4-b7ba-607d6d512a41")
+	)
+	(fp_line
+		(start -12.83 4.3)
+		(end -12.83 -4.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8fe652d6-667a-4ca6-92b4-bcc0e62a1217")
+	)
+	(fp_line
+		(start 7.85 -4.3)
+		(end 7.85 4.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2848be24-18ee-43d8-88ca-cc0a43d8c6ef")
+	)
+	(fp_line
+		(start 7.85 4.3)
+		(end -12.83 4.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9a7e5889-dbbf-4234-bf09-9feae4796789")
+	)
+	(fp_line
+		(start -12.33 -3.55)
+		(end 6.97 -3.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "33960f3b-a8e5-483f-b468-dcf8b5371b6a")
+	)
+	(fp_line
+		(start -12.33 3.55)
+		(end -12.33 -3.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f6432955-1cf0-4961-8916-4a3ebc7e95a4")
+	)
+	(fp_line
+		(start -0.5 3.55)
+		(end 0 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "36594174-c7a2-496a-b5a6-d540a81f4228")
+	)
+	(fp_line
+		(start 0 1.25)
+		(end 0.5 3.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5085aaab-8560-438d-bbcc-19d3d51bedb5")
+	)
+	(fp_line
+		(start 6.97 -3.55)
+		(end 6.97 3.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "003235a6-358e-401e-9cbd-df3fb8ad1548")
+	)
+	(fp_line
+		(start 6.97 3.55)
+		(end -12.33 3.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7ade029a-8a9a-4ab7-b6c2-3cb7bda57802")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -2.855 0 0)
+		(layer "F.Fab")
+		(uuid "9ff4b29e-b034-4ec1-ae55-060ad5511db7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.92)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15625)
+		(uuid "0dbeb1fd-f764-4226-9cf3-46a9a6185c0e")
+	)
+	(pad "2" thru_hole circle
+		(at 2 0)
+		(size 1.6 1.6)
+		(drill 0.92)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "aed2997d-2e41-4310-8963-73a7347540c0")
+	)
+	(pad "3" thru_hole circle
+		(at 4 0)
+		(size 1.6 1.6)
+		(drill 0.92)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7645b212-f70e-4dd5-92a9-be6663b11e24")
+	)
+	(pad "4" thru_hole circle
+		(at 6 0)
+		(size 1.6 1.6)
+		(drill 0.92)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e91f4eaf-9e54-4ae0-b9e3-b71b9a7217cc")
+	)
+	(pad "SH" thru_hole circle
+		(at -0.73 -2.72)
+		(size 2.15 2.15)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ce4151c5-b109-46fc-8aeb-ecca2574a8d5")
+	)
+	(pad "SH" thru_hole circle
+		(at -0.73 2.72)
+		(size 2.15 2.15)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cdbf1a65-27b0-499e-a64f-b23d2fda3d44")
+	)
+	(pad "SH" thru_hole circle
+		(at 6.27 -2.72)
+		(size 2.15 2.15)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "70b4c38a-4a17-4a7a-a15c-97bb97eae3b5")
+	)
+	(pad "SH" thru_hole circle
+		(at 6.27 2.72)
+		(size 2.15 2.15)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7362b0de-3836-415e-95fc-23fbcc70b8aa")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_A_Wuerth_614004134726_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
